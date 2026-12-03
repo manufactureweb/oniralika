@@ -54,6 +54,10 @@
       animation: bat 1.2s ease-in-out infinite;
     }
 
+    .emojis .drapeau {
+      animation-delay: -1.5s;
+    }
+
     @keyframes flotte {
       0%, 100% { transform: translateY(0) rotate(-4deg); }
       50%      { transform: translateY(-0.12em) rotate(4deg); }
@@ -74,9 +78,10 @@
 <body>
   <main>
     <h1>Ce site est à nous</h1>
-    <p class="emojis" aria-label="Sourire et cœur">
+    <p class="emojis" aria-label="Sourire, cœur et drapeau grec">
       <span>😊</span>
       <span class="coeur">❤️</span>
+      <span class="drapeau">🇬🇷</span>
     </p>
   </main>
 </body>
